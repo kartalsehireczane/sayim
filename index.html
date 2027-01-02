@@ -178,7 +178,7 @@ html,body{background:#fff!important;color:#000!important}
 </style>
 </head>
 <body>
-<header><div class="brand"><svg class="elogo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="egL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a60"/><stop offset=".45" stop-color="#d71f2e"/><stop offset="1" stop-color="#8e0b18"/></linearGradient><linearGradient id="esL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="3" y="3" width="58" height="58" rx="14" fill="url(#egL)" stroke="#5e0610" stroke-width="1.5"/><rect x="7.5" y="7.5" width="49" height="49" rx="10" fill="none" stroke="#fff" stroke-width="2.5" opacity=".9"/><rect x="6" y="5" width="52" height="24" rx="11" fill="url(#esL)"/><path d="M22 15h22v7H30v6.5h12v7H30V42h14v7H22z" fill="#fff"/></svg><div class="tt"><p class="org">Kartal Şehir Hastanesi Eczane Birimi</p><h1>Narkotik &amp; Psikotrop İlaç Sayımı</h1></div><svg class="elogo" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="egR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a60"/><stop offset=".45" stop-color="#d71f2e"/><stop offset="1" stop-color="#8e0b18"/></linearGradient><linearGradient id="esR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="3" y="3" width="58" height="58" rx="14" fill="url(#egR)" stroke="#5e0610" stroke-width="1.5"/><rect x="7.5" y="7.5" width="49" height="49" rx="10" fill="none" stroke="#fff" stroke-width="2.5" opacity=".9"/><rect x="6" y="5" width="52" height="24" rx="11" fill="url(#esR)"/><path d="M22 15h22v7H30v6.5h12v7H30V42h14v7H22z" fill="#fff"/></svg></div></header>
+<header><svg class="elogo yan sol" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="egL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5a60"/><stop offset=".45" stop-color="#d71f2e"/><stop offset="1" stop-color="#8e0b18"/></linearGradient><linearGradient id="esL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="3" y="3" width="58" height="58" rx="14" fill="url(#egL)" stroke="#5e0610" stroke-width="1.5"/><rect x="7.5" y="7.5" width="49" height="49" rx="10" fill="none" stroke="#fff" stroke-width="2.5" opacity=".9"/><rect x="6" y="5" width="52" height="24" rx="11" fill="url(#esL)"/><path d="M22 15h22v7H30v6.5h12v7H30V42h14v7H22z" fill="#fff"/></svg><div class="brand"><div class="tt"><p class="org">Kartal Şehir Hastanesi Eczane Birimi</p><h1>Narkotik &amp; Psikotrop İlaç Sayımı</h1></div></div></header>
 <div class="w">
  
  <div class="tabs" id="tabs"></div>
@@ -321,7 +321,7 @@ function elogo(x,cx,cy,z){var k=z/32;x.save();x.translate(cx-z/2,cy-z/2);x.scale
 function img(cb){
  var m=mat(),W=2480,H=1754,M=60,c=document.createElement("canvas");c.width=W;c.height=H;
  var x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);x.textBaseline="middle";x.fillStyle="#000";
- elogo(x,M+50,70,100);elogo(x,W-M-50,70,100);x.fillStyle="#000";
+ x.fillStyle="#000";
  x.font="bold 48px Arial";x.textAlign="center";x.fillText("KARTAL ŞEHİR HASTANESİ NARKOTİK & PSİKOTROP İLAÇ SAYIMI",W/2,50);
  x.font="bold 34px Arial";x.fillText("Tarih: "+m.date,W/2,104);
  var cw=[26,574,130,140,120,160,160,175,175,175,175,175,175],top=140,n=m.rows.length+2,rh=(H-M-top)/n,xs=[M];
@@ -427,7 +427,7 @@ $("wa").addEventListener("click",function(){
 // ---- Yazdır (A4 yatay, Excel düzeni)
 function prn(){
  ensure();
- var m=mat(),W=[65,14,15,14,19,19,24,19,24,19,24,19],h='<div class="tp"><svg class="pl" viewBox="0 0 32 32" role="img" aria-label="Nöbetçi eczane" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="30" height="30" rx="6" fill="#fff"/><rect x="3.2" y="3.2" width="25.6" height="25.6" rx="4" fill="#e01820"/><path fill="#fff" d="M10.2 7.6h12.1v3.5h-7.9v3.6h6.9v3.5h-6.9v3.8h8.1v3.5H10.2z"/></svg><div class="tc"><h2>KARTAL ŞEHİR HASTANESİ NARKOTİK &amp; PSİKOTROP İLAÇ SAYIMI</h2><div class="dt">Tarih: '+m.date+'</div></div><svg class="pl" viewBox="0 0 32 32" role="img" aria-label="Nöbetçi eczane" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="30" height="30" rx="6" fill="#fff"/><rect x="3.2" y="3.2" width="25.6" height="25.6" rx="4" fill="#e01820"/><path fill="#fff" d="M10.2 7.6h12.1v3.5h-7.9v3.6h6.9v3.5h-6.9v3.8h8.1v3.5H10.2z"/></svg></div><table><colgroup>'+W.map(function(w){return'<col style="width:'+w+'mm">'}).join("")+'</colgroup><thead><tr class="sr"><th colspan="4" style="background:#fff;border:0"></th><th colspan="2">'+m.sa[0]+'</th><th colspan="2">SAAT:</th><th colspan="2">SAAT:</th><th colspan="2">SAAT:</th></tr><tr>'+HD.slice(1).map(function(x){return"<th>"+x+"</th>"}).join("")+"</tr></thead><tbody>",last="";
+ var m=mat(),W=[65,14,15,14,19,19,24,19,24,19,24,19],h='<div class="tp"><div class="tc"><h2>KARTAL ŞEHİR HASTANESİ NARKOTİK &amp; PSİKOTROP İLAÇ SAYIMI</h2><div class="dt">Tarih: '+m.date+'</div></div></div><table><colgroup>'+W.map(function(w){return'<col style="width:'+w+'mm">'}).join("")+'</colgroup><thead><tr class="sr"><th colspan="4" style="background:#fff;border:0"></th><th colspan="2">'+m.sa[0]+'</th><th colspan="2">SAAT:</th><th colspan="2">SAAT:</th><th colspan="2">SAAT:</th></tr><tr>'+HD.slice(1).map(function(x){return"<th>"+x+"</th>"}).join("")+"</tr></thead><tbody>",last="";
  m.rows.forEach(function(r,i){
   h+='<tr class="'+(i%2?"z":"")+'">';
   h+='<td class="n '+r[0]+'">'+esc(r[1])+"</td>";
@@ -546,23 +546,26 @@ $("rst").addEventListener("click",function(){
 init();draw();
 </script>
 <style id="ortak-tema">
-/* ---- Ortak tema: üst bant, logolar ve gizli animasyon (bütün sayfalarda aynı) ---- */
+/* ---- Ortak tema: üst bant, logolar ve imza (bütün sayfalarda aynı) ---- */
 .brand{display:flex;align-items:center;justify-content:center;gap:12px;min-width:0}
 .brand .tt{text-align:center;min-width:0}
 .brand .org{margin:0 0 2px;color:#9fb8d4;font-size:clamp(12px,1.8vw,14px);line-height:1.5;font-weight:600;letter-spacing:.01em}
 header .brand h1{flex:none!important;margin:0;color:#fff;font-size:clamp(20px,3.2vw,26px)!important;font-weight:700;line-height:1.15;letter-spacing:.1px;text-align:center;text-wrap:balance}
 .elogo{flex:none;height:auto}
-.elogo{width:clamp(38px,5.4vw,50px);border-radius:0;overflow:visible;animation:eBlink 1.7s ease-in-out infinite}
+.brand{min-height:clamp(52px,7.2vw,70px)}
+.elogo{width:clamp(52px,7.2vw,70px);border-radius:0;overflow:visible;animation:eBlink 1.7s ease-in-out infinite}
 @keyframes eBlink{0%,50%,100%{filter:brightness(1.12) drop-shadow(0 3px 2px rgba(0,0,0,.75)) drop-shadow(0 0 5px rgba(255,70,70,.95)) drop-shadow(0 0 16px rgba(255,30,45,.8))}62%,88%{filter:brightness(.42) drop-shadow(0 3px 2px rgba(0,0,0,.75)) drop-shadow(0 0 1px rgba(255,70,70,.15)) drop-shadow(0 0 2px rgba(255,30,45,0))}}
 @media (prefers-reduced-motion:reduce){.elogo{animation:none;filter:brightness(1.12) drop-shadow(0 3px 2px rgba(0,0,0,.75)) drop-shadow(0 0 5px rgba(255,70,70,.95)) drop-shadow(0 0 16px rgba(255,30,45,.8))}}
-.elogo.armed{animation:none;filter:brightness(1.12) drop-shadow(0 3px 2px rgba(0,0,0,.75)) drop-shadow(0 0 5px rgba(255,70,70,.95)) drop-shadow(0 0 16px rgba(255,30,45,.8))}
 header{position:relative}
 #egg{position:absolute;left:0;right:0;top:0;bottom:0;z-index:30;overflow:hidden;opacity:0;transition:opacity .35s ease;touch-action:none}
 #egg.on{opacity:1}#egg.off{opacity:0}
-#egg .gcv{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:pointer;user-select:none;-webkit-user-select:none}
+#egg .cpy{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0 44px;text-align:center;color:#fff;background:linear-gradient(#04152b,#0d2a4d)}
+#egg .cpy b{font-size:clamp(15px,2.6vw,22px);font-weight:700;line-height:1.25}
+#egg .cpy span{font-size:clamp(12px,1.8vw,14px);color:#9fb8d4}
 #egg .gx{position:absolute;top:6px;right:8px;min-height:0;width:30px;height:30px;padding:0;border-radius:50%;font-size:15px;line-height:1;color:#e8eef6;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);box-shadow:none}
 @media print{#egg{display:none!important}}
-header{justify-content:center;padding:12px!important;border-bottom:4px solid #082f5c}
+header{justify-content:center;padding:12px 20px!important;border-bottom:4px solid #082f5c}
+@media(max-width:600px){header{padding:10px 12px!important}}
 /* Üst bant sabit: sayfa kaydırılınca yerinde kalır */
 header{position:sticky!important;top:env(safe-area-inset-top,0px)!important;z-index:8!important}
 header::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:env(safe-area-inset-top,0px);background:#04152b}
@@ -570,146 +573,35 @@ html{scroll-padding-top:110px}
 </style>
 <script>
 (function(){
-/* ---------- Gizli oyun: Eczaneye koşan ampul ---------- */
+/* ---------- İmza (logoya 3 kez tıklayınca) ---------- */
 {
-let eggN=0,eggT=null;const HK='ampulHi_'+(location.pathname.split('/').pop()||'index');
+let eggN=0,eggT=null;
 function showEgg(){
   if(document.getElementById('egg'))return;
   const hd=document.querySelector('header');const o=document.createElement('div');o.id='egg';
-  o.innerHTML='<canvas class="gcv" aria-label="Eczaneye koşan ampul oyunu"></canvas><button type="button" class="gx" aria-label="Oyunu kapat">✕</button>';
+  o.innerHTML='<div class="cpy" role="status"><b>Ecz. Ata Bora AKÇIL</b><span>Kartal Şehir Hastanesi Eczane Birimi · 2027</span></div><button type="button" class="gx" aria-label="Kapat">✕</button>';
   hd.appendChild(o);requestAnimationFrame(()=>o.classList.add('on'));
-  const cv=o.querySelector('canvas'),c=cv.getContext('2d');
-  let W=0,H=0,k=1,dpr=1;
-  const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=o.clientWidth;H=o.clientHeight;cv.width=W*dpr;cv.height=H*dpr;k=H/150};
-  size();const ro=new ResizeObserver(size);ro.observe(o);
-  let hi=0;try{hi=+localStorage.getItem(HK)||0}catch(e){}
-  // durum
-  let st='ready',t0=0,last=0,raf=0,score=0,speed=0,dist=0,goal=1000,lvl=1,win=0,flash=0,dead=0;
-  const P={y:0,vy:0,duck:false,hold:false,air:false,step:0};
-  let obs=[],clouds=[],stars=[],nextObs=0,shop=null;
-  for(let i=0;i<40;i++)stars.push({x:Math.random(),y:Math.random()*.55,r:Math.random()<.2?1.4:.8});
-  for(let i=0;i<3;i++)clouds.push({x:Math.random()*1.2,y:.12+Math.random()*.25,w:.08+Math.random()*.06});
-  const G=()=>H-18*k;                     // zemin çizgisi
-  const reset=()=>{score=0;dist=0;speed=6.5;goal=600;lvl=1;obs=[];shop=null;nextObs=60;P.y=0;P.vy=0;P.air=false;P.duck=false;win=0;flash=0};
-  const jump=()=>{if(st!=='run'){if(st==='over'&&performance.now()-dead<400)return;reset();st='run';return}if(!P.air&&!P.duck){P.vy=-9.2;P.air=true;P.hold=true}};
-  const BX=()=>Math.max(44*k,W*.08);
-  // engeller: ilaç kutusu, şurup şişesi, şırınga, ilaç kutusu yığını; havada mikrop
-  function spawn(){const r=Math.random(),air=score>350&&r<.22;
-    if(air){const lvlY=[0,1,2][Math.floor(Math.random()*3)];obs.push({t:'g',x:W+20,w:30*k,h:20*k,y:[30,46,64][lvlY]*k,ph:Math.random()*6});return}
-    const kinds=[{t:'box',w:20,h:24},{t:'syr',w:12,h:40},{t:'bot',w:18,h:32},{t:'stack',w:44,h:26}];
-    const q=kinds[Math.floor(Math.random()*(score>150?4:3))];obs.push({t:q.t,x:W+20,w:q.w*k,h:q.h*k,y:0})}
-  // çizim yardımcıları
-  const rr=(x,y,w,h,r)=>{c.beginPath();c.roundRect?c.roundRect(x,y,w,h,r):c.rect(x,y,w,h)};
-  function bulb(x,gy,tt){const s=k,du=P.duck,base=gy-P.y,cx=x+13*s;
-    const legL=du?5*s:11*s,sw=P.air?0:Math.sin(P.step)*5*s;
-    // bacaklar
-    c.strokeStyle='#e8eef6';c.lineWidth=2.4*s;c.lineCap='round';
-    c.beginPath();c.moveTo(cx-3.5*s,base-legL);c.lineTo(cx-3.5*s+sw,base-1*s);c.moveTo(cx+3.5*s,base-legL);c.lineTo(cx+3.5*s-sw,base-1*s);c.stroke();
-    c.fillStyle='#e8eef6';c.fillRect(cx-3.5*s+sw-3*s,base-2.4*s,5*s,2.4*s);c.fillRect(cx+3.5*s-sw-2*s,base-2.4*s,5*s,2.4*s);
-    // ampul (cam gövde, boyun, kırılma halkası, uç)
-    const bw=15*s,bh=du?15*s:22*s,bot=base-legL,top=bot-bh,nk=du?4*s:7*s,hw=4.6*s,hh=du?6*s:9*s;
-    const neckTop=top-nk,headTop=neckTop-hh;
-    const amp=()=>{c.beginPath();c.moveTo(cx-bw/2,top+4*s);c.lineTo(cx-bw/2,bot-4*s);c.quadraticCurveTo(cx-bw/2,bot,cx-bw/2+4*s,bot);c.lineTo(cx+bw/2-4*s,bot);c.quadraticCurveTo(cx+bw/2,bot,cx+bw/2,bot-4*s);c.lineTo(cx+bw/2,top+4*s);c.quadraticCurveTo(cx+bw/2,top,cx+2.2*s,neckTop);c.quadraticCurveTo(cx+hw,neckTop-hh*.35,cx+hw*.9,neckTop-hh*.6);c.quadraticCurveTo(cx+1.5*s,headTop+1.5*s,cx,headTop);c.quadraticCurveTo(cx-1.5*s,headTop+1.5*s,cx-hw*.9,neckTop-hh*.6);c.quadraticCurveTo(cx-hw,neckTop-hh*.35,cx-2.2*s,neckTop);c.quadraticCurveTo(cx-bw/2,top,cx-bw/2,top+4*s);c.closePath();};amp();
-    const gl=c.createLinearGradient(cx-bw/2,0,cx+bw/2,0);gl.addColorStop(0,'rgba(215,236,255,.8)');gl.addColorStop(.5,'rgba(240,248,255,.5)');gl.addColorStop(1,'rgba(205,228,252,.75)');c.fillStyle=gl;c.fill();
-    c.save();c.clip();const lq=bot-bh*.68+(P.air?-P.vy*.25*s:Math.sin(tt/180)*.8*s);
-    const lg=c.createLinearGradient(0,lq,0,bot);lg.addColorStop(0,'#7fd0ff');lg.addColorStop(1,'#2f8fd6');c.fillStyle=lg;c.beginPath();c.moveTo(cx-bw,lq);c.quadraticCurveTo(cx,lq+(P.air?2*s:-1.5*s),cx+bw,lq);c.lineTo(cx+bw,bot+2*s);c.lineTo(cx-bw,bot+2*s);c.closePath();c.fill();c.restore();
-    amp();c.strokeStyle='#f4f9ff';c.lineWidth=1.5*s;c.stroke();
-    // parlama
-    c.strokeStyle='rgba(255,255,255,.85)';c.lineWidth=1.6*s;c.beginPath();c.moveTo(cx-bw/2+3*s,top+5*s);c.lineTo(cx-bw/2+3*s,bot-6*s);c.stroke();
-    // kırılma halkası
-    c.strokeStyle='#d7262e';c.lineWidth=1.8*s;c.beginPath();c.moveTo(cx-2.6*s,neckTop-1*s);c.lineTo(cx+2.6*s,neckTop-1*s);c.stroke();
-    // yüz
-    const fy=bot-bh*(du?.42:.45);const blink=(tt%3000)<120;
-    if(st==='over'){c.lineWidth=1.5*s;c.strokeStyle='#0d2a4d';for(const ex of [-3.2,3.2]){c.beginPath();c.moveTo(cx+ex*s-1.8*s,fy-1.8*s);c.lineTo(cx+ex*s+1.8*s,fy+1.8*s);c.moveTo(cx+ex*s+1.8*s,fy-1.8*s);c.lineTo(cx+ex*s-1.8*s,fy+1.8*s);c.stroke()}}
-    else for(const ex of [-3.2,3.2]){if(blink){c.fillStyle='#0d2a4d';c.fillRect(cx+ex*s-1.8*s,fy,3.6*s,1.1*s)}else{c.fillStyle='#fff';c.beginPath();c.arc(cx+ex*s,fy,2.2*s,0,6.283);c.fill();c.fillStyle='#0d2a4d';c.beginPath();c.arc(cx+ex*s+.8*s,fy,1.2*s,0,6.283);c.fill()}}
-    c.strokeStyle='#0d2a4d';c.lineWidth=1.1*s;c.beginPath();st==='over'?c.arc(cx,fy+5*s,1.8*s,Math.PI*1.15,Math.PI*1.85):c.arc(cx,fy+2.6*s,1.8*s,.2,Math.PI-.2);c.stroke();
-    return {x:cx-bw/2+2*s,y:headTop+3*s,w:bw-4*s,h:base-headTop-5*s}}
-  function drawObs(b){const gy=G(),s=k;
-    if(b.t==='g'){const y=gy-b.y,cx=b.x+b.w/2,cy=y-b.h/2,f=Math.sin(b.ph)*2*s;c.fillStyle='#7bd389';c.beginPath();c.arc(cx,cy,8*s,0,6.283);c.fill();
-      c.strokeStyle='#7bd389';c.lineWidth=2*s;for(let i=0;i<8;i++){const a=i*Math.PI/4+b.ph*.2;c.beginPath();c.moveTo(cx+Math.cos(a)*8*s,cy+Math.sin(a)*8*s);c.lineTo(cx+Math.cos(a)*(12*s+f),cy+Math.sin(a)*(12*s+f));c.stroke()}
-      c.fillStyle='#14361d';c.fillRect(cx-4*s,cy-2*s,2.4*s,2.4*s);c.fillRect(cx+1.6*s,cy-2*s,2.4*s,2.4*s);return {x:b.x+4*s,y:cy-9*s,w:b.w-8*s,h:18*s}}
-    const x=b.x,y=gy-b.h;
-    if(b.t==='box'||b.t==='stack'){const n=b.t==='stack'?2:1,bw=b.w/n;for(let i=0;i<n;i++){const bx=x+i*bw,bh=i===1?b.h*.75:b.h,by=gy-bh;c.fillStyle='#f4f6f9';c.fillRect(bx+1,by,bw-2,bh);c.fillStyle='#d7262e';c.fillRect(bx+1,by+bh*.35,bw-2,bh*.22);c.fillStyle='#fff';const m=bx+bw/2,mm=by+bh*.46;c.fillRect(m-1.5*s,mm-4*s,3*s,8*s);c.fillRect(m-4*s,mm-1.5*s,8*s,3*s)}}
-    else if(b.t==='syr'){c.fillStyle='#cfe3f7';c.fillRect(x+3*s,y+8*s,6*s,b.h-12*s);c.fillStyle='#d7262e';c.fillRect(x+3*s,y+b.h*.5,6*s,b.h*.4-4*s);c.fillStyle='#9aa6b5';c.fillRect(x,y+6*s,12*s,2.5*s);c.fillRect(x+4.5*s,y,3*s,6*s);c.fillRect(x+5.4*s,gy-4*s,1.2*s,4*s)}
-    else{c.fillStyle='#8a4b1e';rr(x+1,y+8*s,b.w-2,b.h-8*s,3*s);c.fill();c.fillStyle='#f4f6f9';c.fillRect(x+2*s,y+14*s,b.w-4*s,9*s);c.fillStyle='#1b2733';c.fillRect(x+5*s,y,b.w-10*s,8*s);c.fillStyle='#d7262e';c.fillRect(x+b.w/2-1*s,y+15.5*s,2*s,6*s);c.fillRect(x+b.w/2-3*s,y+17.5*s,6*s,2*s)}
-    return {x:x+2*s,y:y+2*s,w:b.w-4*s,h:b.h-2*s}}
-  function drawShop(x){const gy=G(),s=k,w=70*s,h=62*s,y=gy-h;c.fillStyle='#2b3a4f';c.fillRect(x,y,w,h);c.fillStyle='#ffe9a8';c.fillRect(x+10*s,y+24*s,18*s,16*s);c.fillRect(x+42*s,y+24*s,18*s,16*s);
-    c.fillStyle='#1a2533';c.fillRect(x+27*s,gy-24*s,16*s,24*s);c.fillStyle='#ffe9a8';c.fillRect(x+29*s,gy-22*s,12*s,22*s);
-    const on=(performance.now()%1400)<1000;c.fillStyle=on?'#ff2a2a':'#8a1a1a';if(on){c.shadowColor='#ff3c3c';c.shadowBlur=14*s}rr(x+w/2-10*s,y-24*s,20*s,20*s,3*s);c.fill();c.shadowBlur=0;
-    c.fillStyle='#fff';c.font=`800 ${15*s}px system-ui,sans-serif`;c.textAlign='center';c.textBaseline='middle';c.fillText('E',x+w/2,y-13.5*s);c.fillStyle='#cfd8e4';c.font=`700 ${7*s}px system-ui,sans-serif`;c.fillText('ECZANE',x+w/2,y+9*s)}
-  const hit=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
-  function frame(now){if(!o.isConnected){ro.disconnect();return}
-    const dt=Math.min(3,(now-(last||now))/16.667);last=now;
-    c.setTransform(dpr,0,0,dpr,0,0);
-    // gökyüzü
-    const sky=c.createLinearGradient(0,0,0,H);sky.addColorStop(0,'#04152b');sky.addColorStop(1,'#0d2a4d');c.fillStyle=sky;c.fillRect(0,0,W,H);
-    c.fillStyle='rgba(220,232,255,.75)';for(const s of stars){c.beginPath();c.arc(s.x*W,s.y*H,s.r*k,0,6.283);c.fill()}
-    if(st==='run'){speed=Math.min(15,6.5+score/160);const mv=speed*dt*k;dist+=mv;score+=dt*.25*speed/6.5;
-      if(Math.floor(score/100)>Math.floor((score-dt*.25*speed/6.5)/100))flash=40;
-      for(const cl of clouds){cl.x-=mv*.15/W;if(cl.x<-.2){cl.x=1.1;cl.y=.12+Math.random()*.25}}
-      // fizik
-      if(P.air){const g=P.hold&&P.vy<0?.62:1.25;P.vy+=g*dt;P.y-=P.vy*dt*k;if(P.y<=0){P.y=0;P.vy=0;P.air=false}}
-      if(!P.air)P.step+=.38*dt*speed/6.5;
-      // engeller
-      nextObs-=dt;if(nextObs<=0&&!shop){spawn();nextObs=(48+Math.random()*60)*(7/speed)*(1+.25*Math.random())}
-      for(const b of obs){b.x-=mv*(b.t==='g'?1.12:1);if(b.t==='g')b.ph+=.15*dt}obs=obs.filter(b=>b.x>-80*k);
-      // eczane
-      if(score>=goal&&!shop){shop={x:W+20};obs=obs.filter(b=>b.x<W*.6)}
-      if(shop){shop.x-=mv;if(shop.x+35*k<=BX()+14*k&&!win){win=1;lvl++;goal+=800;setTimeout(()=>{shop=null;win=0},1800)}}
-    }
-    // bulutlar
-    c.fillStyle='rgba(143,176,214,.25)';for(const cl of clouds){const x=cl.x*W,y=cl.y*H,w=cl.w*W;rr(x,y,w,7*k,4*k);c.fill();rr(x+w*.2,y-5*k,w*.5,7*k,4*k);c.fill()}
-    // zemin
-    const gy=G();c.strokeStyle='#8fb0d6';c.lineWidth=1.5*k;c.beginPath();c.moveTo(0,gy);c.lineTo(W,gy);c.stroke();
-    c.fillStyle='rgba(143,176,214,.55)';for(let i=0;i<W/18;i++){const x=((i*37-dist*1)%W+W)%W;c.fillRect(x,gy+4*k+(i%3)*3*k,(i%2?3:6)*k,1.2*k)}
-    if(shop)drawShop(shop.x);
-    let pb=null;const boxes=obs.map(drawObs);
-    if(!(win&&shop))pb=bulb(BX(),gy,now);
-    if(st==='run'&&pb&&!win)for(const b of boxes)if(hit(pb,b)){st='over';dead=performance.now();if(score>hi){hi=Math.floor(score);try{localStorage.setItem(HK,hi)}catch(e){}}break}
-    // skor ve ilerleme
-    c.textAlign='right';c.textBaseline='top';c.font=`700 ${12*k}px ui-monospace,Menlo,Consolas,monospace`;
-    const sc=String(Math.floor(score)).padStart(5,'0'),hs='EN İYİ '+String(Math.floor(hi)).padStart(5,'0');
-    if(!(flash>0&&Math.floor(flash/6)%2)){c.fillStyle='#e8eef6';c.fillText(sc,W-46*k,8*k)}if(flash>0)flash-=dt;
-    c.fillStyle='rgba(200,214,232,.7)';c.fillText(hs,W-46*k-c.measureText(sc+'  ').width,8*k);
-    // eczaneye mesafe
-    const pr=Math.max(0,Math.min(1,1-(goal-score)/(lvl===1?600:800))),bw=Math.min(180*k,W*.3),bx=12*k,by=10*k;
-    c.fillStyle='rgba(143,176,214,.25)';rr(bx,by,bw,6*k,3*k);c.fill();c.fillStyle='#ffd34d';rr(bx,by,bw*pr,6*k,3*k);c.fill();
-    c.fillStyle='#d7262e';rr(bx+bw+4*k,by-4*k,14*k,14*k,2*k);c.fill();c.fillStyle='#fff';c.textAlign='center';c.textBaseline='middle';c.font=`800 ${10*k}px system-ui,sans-serif`;c.fillText('E',bx+bw+11*k,by+3*k);
-    c.textAlign='left';c.textBaseline='top';c.fillStyle='rgba(200,214,232,.8)';c.font=`600 ${8.5*k}px system-ui,sans-serif`;c.fillText(`${lvl}. nöbetçi eczaneye`,bx,by+10*k);
-    // mesajlar
-    c.textAlign='center';c.textBaseline='middle';
-    const msg=(a,b)=>{c.fillStyle='#e8eef6';c.font=`800 ${16*k}px system-ui,sans-serif`;c.fillText(a,W/2,H*.4);if(b){c.fillStyle='rgba(200,214,232,.85)';c.font=`600 ${10*k}px system-ui,sans-serif`;c.fillText(b,W/2,H*.4+18*k)}};
-    const ctl=matchMedia('(pointer:coarse)').matches?'Zıplamak için dokun · eğilmek için aşağı kaydır':'Boşluk / ↑ zıpla · ↓ eğil';
-    if(st==='ready')msg('Ampulü eczaneye ulaştır!',ctl);
-    if(st==='over'){msg('OYUN BİTTİ','Tekrar oynamak için dokun / boşluk');c.strokeStyle='#e8eef6';c.lineWidth=2.2*k;c.beginPath();c.arc(W/2,H*.4-24*k,7*k,.6,5.6);c.stroke()}
-    if(win){c.fillStyle='#ffd34d';c.font=`800 ${15*k}px system-ui,sans-serif`;c.fillText('Eczaneye ulaştın! ✓',W/2,H*.38);c.fillStyle='rgba(200,214,232,.85)';c.font=`600 ${10*k}px system-ui,sans-serif`;c.fillText('Sıradaki nöbetçi eczane daha uzakta…',W/2,H*.38+17*k)}
-    raf=requestAnimationFrame(frame)}
-  raf=requestAnimationFrame(frame);
-  // kontroller
-  const close=()=>{cancelAnimationFrame(raf);ro.disconnect();document.removeEventListener('keydown',kd,true);document.removeEventListener('keyup',ku,true);o.classList.remove('on');o.classList.add('off');setTimeout(()=>o.remove(),400)};
-  const kd=e=>{if(e.key==='Escape'){e.preventDefault();close();return}
-    if(e.key===' '||e.key==='ArrowUp'){e.preventDefault();if(!e.repeat)jump()}
-    if(e.key==='ArrowDown'){e.preventDefault();if(st==='run'){P.duck=true;if(P.air)P.vy+=4}}};
-  const ku=e=>{if(e.key===' '||e.key==='ArrowUp')P.hold=false;if(e.key==='ArrowDown')P.duck=false};
-  document.addEventListener('keydown',kd,true);document.addEventListener('keyup',ku,true);
+  const close=()=>{document.removeEventListener('keydown',kd,true);o.classList.remove('on');o.classList.add('off');setTimeout(()=>o.remove(),400)};
+  const kd=e=>{if(e.key==='Escape'){e.preventDefault();close()}};
+  document.addEventListener('keydown',kd,true);
   o.querySelector('.gx').addEventListener('click',e=>{e.stopPropagation();close()});
-  let ty=0;
-  cv.addEventListener('pointerdown',e=>{e.preventDefault();ty=e.clientY;jump()});
-  cv.addEventListener('pointermove',e=>{if(e.buttons&&e.clientY-ty>24&&st==='run'){P.duck=true;P.hold=false}});
-  cv.addEventListener('pointerup',()=>{P.hold=false;P.duck=false});
-  cv.addEventListener('pointercancel',()=>{P.hold=false;P.duck=false});
 }
-{let armed=null,armT=null;
-const disarm=()=>{if(!armed)return;const p=armed.querySelector('.eplay');if(p)p.remove();armed.querySelector('.epath').style.display='';armed.classList.remove('armed');armed.removeAttribute('role');armed.removeAttribute('aria-label');armed.removeAttribute('tabindex');armed.style.cursor='default';armed=null;clearTimeout(armT)};
-const arm=l=>{disarm();armed=l;l.classList.add('armed');l.querySelector('.epath').style.display='none';
-  const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('class','eplay');p.setAttribute('d','M25 17 L48 32 L25 47 Z');p.setAttribute('fill','#fff');p.setAttribute('stroke','#fff');p.setAttribute('stroke-width','3');p.setAttribute('stroke-linejoin','round');l.appendChild(p);
-  l.setAttribute('role','button');l.setAttribute('aria-label','Oynat');l.setAttribute('tabindex','0');l.style.cursor='pointer';armT=setTimeout(disarm,10000)};
-const play=()=>{disarm();showEgg()};
-document.querySelectorAll('.elogo').forEach(l=>{const ep=l.querySelector('path:last-of-type');if(ep)ep.classList.add('epath');l.style.cursor='default';l.style.touchAction='manipulation';
-  l.addEventListener('click',()=>{if(armed===l){play();return}clearTimeout(eggT);eggN++;if(eggN>=3){eggN=0;arm(l);return}eggT=setTimeout(()=>{eggN=0},2500)});
-  l.addEventListener('keydown',e=>{if(armed===l&&(e.key==='Enter'||e.key===' ')){e.preventDefault();play()}})});}
+{const hb=document.querySelector('header');hb.style.touchAction='manipulation';
+  hb.addEventListener('click',e=>{if(e.target.closest('button,a,input,select,textarea,label,#egg'))return;clearTimeout(eggT);eggN++;if(eggN>=3){eggN=0;showEgg();return}eggT=setTimeout(()=>{eggN=0},2500)})}
 }
 })();
 </script>
+<style id="yan-logolar">
+/* ---- Sayım sayfaları: E logosu bandın en solunda, başlık ortada (logo diğer sayfalardaki gibi yavaşça yanıp söner) ---- */
+header{padding-left:calc(clamp(52px,7.2vw,70px) + 28px)!important;padding-right:calc(clamp(52px,7.2vw,70px) + 28px)!important}
+.elogo.yan{position:absolute;top:50%;left:max(16px,calc((100% - 720px)/2 + 12px));transform:translateY(-50%);width:clamp(52px,7.2vw,70px)}
+@media(max-width:600px){header{padding-left:calc(clamp(52px,7.2vw,70px) + 18px)!important;padding-right:calc(clamp(52px,7.2vw,70px) + 18px)!important}.elogo.yan{left:10px}}
+</style>
+<style id="tabela-isik">
+/* ---- E logosu: parlak kutu, hiç sönmeden yavaşça parlayıp kısılan (nefes alan) ışık ---- */
+@keyframes eNefes{0%,100%{filter:brightness(1.15) drop-shadow(0 3px 2px rgba(0,0,0,.75)) drop-shadow(0 0 6px rgba(255,70,70,1)) drop-shadow(0 0 20px rgba(255,30,45,.85))}50%{filter:brightness(.8) drop-shadow(0 3px 2px rgba(0,0,0,.75)) drop-shadow(0 0 2px rgba(255,70,70,.5))}}
+.elogo:not(.armed){animation:eNefes 2.6s ease-in-out infinite!important}
+@media (prefers-reduced-motion:reduce){.elogo:not(.armed){animation:none!important}}
+</style>
 </body>
 </html>
